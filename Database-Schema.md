@@ -18,7 +18,6 @@
 | id         |     integer      |    not null, primary key    |
 | name  | string(50)    | not null    |
 | userId   | integer     | not null, foreignKey  |
-| photoId   | integer     | not null, foreignKey  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
