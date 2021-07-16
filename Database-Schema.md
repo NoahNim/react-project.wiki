@@ -38,7 +38,6 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| name  | string(50)    | not null    |
 | content   | text     | not null  |
 | userId   | integer     | not null, foreignKey  |
 | photoId   | integer     | not null, foreignKey  |
