@@ -1,1 +1,1 @@
-This is the wiki for Photod.
+This is the wiki for Phodo.
