@@ -1,1 +1,1 @@
-Welcome to the react-project wiki!
+This is the wiki for Photod.
