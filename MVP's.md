@@ -1,5 +1,5 @@
-#Phodo
-##A site for users to share photos!
+# Phodo
+## A site for users to share photos!
 
 ## Main Features
 ### New account creation, log in, log out, and guest/demo login
