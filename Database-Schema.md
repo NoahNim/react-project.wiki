@@ -30,7 +30,7 @@
 | name  | string(50)    | not null    |
 | imgUrl   | string | not null  |
 | userId   | integer     | not null, foreignKey  |
-| albumId   | integer     | not null, foreignKey  |
+| albumId   | integer     | foreignKey  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
